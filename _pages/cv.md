@@ -11,54 +11,43 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D. in Civil and Environmental Engineering, Southern Methodist University, Dallas, Texas (in progress)
+  * Dissertation: *An Integrated Computer Vision and Machine Learning Framework for Adaptive Signal Control with an Equity Perspective*
+  * Advisor: Dr. Khaled Abdelghany
+* M.S. in Computer Science (Data Science), Capital University of Science and Technology, Islamabad, 2022
+* M.Sc. in Information Technology, University of Central Punjab
 
-Work experience
+Research experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* Graduate Research Assistant, Lyle School of Engineering, Southern Methodist University
+  * Vision-based traffic monitoring, reinforcement learning for traffic signal control, and digital twin simulation
+  * Supervisor: Dr. Khaled Abdelghany
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Machine learning: deep reinforcement learning (DQN, MADDPG, MAPPO, QMIX), computer vision (YOLO, ByteTrack), natural language processing (BERT), explainable AI (SHAP, LIME)
+* Simulation: SUMO, CARLA, Unity
+* Programming and tools: Python, PyTorch, Hugging Face Transformers, SQL, Git
 
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-Talks
+
+Service
 ======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
+* Reviewer, IEEE Open Journal of Intelligent Transportation Systems
+* Certificate of Reviewing, IEEE (2025)
+* Certificate of Reviewing, Elsevier (2023)
+
+Certifications
 ======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+* Moody School Leadership Academy, Moody School of Graduate and Advanced Studies, SMU (2026)
+* Responsible Conduct of Research: Engineering and Computing, CITI Program (2025)
+* Data Analytics and Business Intelligence, Virtual University (2023)
+* Introduction to Microsoft Azure Cloud Services, Microsoft (2022)
+* SQL for Data Science, University of California, Davis (2022)
+* Data Analytics Methods for Marketing, Meta (2022)
+* Data Analysis with Python, IBM (2022)
+* Share Data Through the Art of Visualization, Google (2022)
