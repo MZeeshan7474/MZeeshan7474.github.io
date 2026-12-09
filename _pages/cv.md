@@ -13,7 +13,7 @@ Education
 ======
 * Ph.D. in Civil and Environmental Engineering / Computer Science, Southern Methodist University, Dallas, Texas (in progress)
   * Dissertation: *An Integrated Computer Vision and Machine Learning Framework for Adaptive Signal Control with an Equity Perspective*
-* M.S. in Computer Science (Data Science), Capital University of Science and Technology, Islamabad, 2022
+* M.S. in Computer Science (Data Science), Capital University of Science and Technology, Islamabad
 * M.Sc. in Information Technology, University of Central Punjab
 * Bachelor in Information Technology and Management, University of Central Punjab
 
