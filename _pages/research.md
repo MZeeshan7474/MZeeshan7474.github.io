@@ -26,3 +26,13 @@ I use explainability methods such as SHAP and LIME to show why a model produced 
 Text Mining and Applied Machine Learning
 ------
 My earlier and ongoing work includes defect discovery from consumer reviews and complaints, disaster damage assessment from social media posts, open-world intrusion detection with conformal prediction, and passenger demand forecasting for airline routes.
+
+Ongoing Work
+------
+* **Multi-agent reinforcement learning for autonomous driving.** A comparison of MADDPG, MAPPO, and QMIX in the CARLA simulator under adversarial scenarios, with explainability analysis of the learned policies.
+* **Hybrid rule and reinforcement learning control for delivery drone fleets.** A fleet simulator with wind, battery limits, and no-fly zones in which a learned policy works alongside a rule-based dispatcher. The manuscript is under review, and the code will be released after publication.
+* **Driver-assistance failures in consumer complaints.** Classification of failure types from NHTSA complaint text. The manuscript is in revision, and the code is public.
+
+Preprint
+------
+* Z. Younas and K. Abdelghany, "Trustworthy AI for Traffic Monitoring: A Digital-Twin Framework for Systematic Validation of Vision-Based Performance Analytics," SSRN, 2026. [doi.org/10.2139/ssrn.7454776](https://doi.org/10.2139/ssrn.7454776)
