@@ -13,7 +13,6 @@ Education
 ======
 * Ph.D. in Civil and Environmental Engineering / Computer Science, Southern Methodist University, Dallas, Texas (in progress)
   * Dissertation: *An Integrated Computer Vision and Machine Learning Framework for Adaptive Signal Control with an Equity Perspective*
-  * Advisor: Dr. Khaled Abdelghany
 * M.S. in Computer Science (Data Science), Capital University of Science and Technology, Islamabad, 2022
 * M.Sc. in Information Technology, University of Central Punjab
 
@@ -21,7 +20,6 @@ Research experience
 ======
 * Graduate Research Assistant, Lyle School of Engineering, Southern Methodist University
   * Vision-based traffic monitoring, reinforcement learning for traffic signal control, and digital twin simulation
-  * Supervisor: Dr. Khaled Abdelghany
 
 Skills
 ======
