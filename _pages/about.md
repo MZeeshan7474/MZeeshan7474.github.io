@@ -7,6 +7,8 @@ redirect_from:
   - /about.html
 ---
 
+<img src="/images/mustang.png" alt="" style="float: right; width: 280px; max-width: 40%; margin: 0 0 1em 1.5em;">
+
 Zeeshan Younas is a PhD researcher at Southern Methodist University (SMU) who works on artificial intelligence for intelligent transportation systems. He holds a master's degree in computer science. His research focuses on reinforcement learning, computer vision, natural language processing, digital twins, explainable AI, and autonomous vehicles, with an emphasis on building systems that stay reliable under real-world operating conditions.
 
 As a Research Assistant on an FHWA-funded project, he develops AI-driven methods for real-time traffic perception and adaptive signal control. This work combines computer vision, reinforcement learning, and simulation-based digital twins. His research has led to peer-reviewed publications in transportation, machine learning, electric vehicles, autonomous systems, and explainable AI.
