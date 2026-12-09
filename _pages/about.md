@@ -19,6 +19,8 @@ At a Glance
 - **9 peer-reviewed journal articles**, 7 as first or sole author
 - **Reviewer** for the IEEE Open Journal of Intelligent Transportation Systems, with more than 18 manuscripts reviewed
 - **4 open-source simulation projects** on [GitHub](https://github.com/MZeeshan7474)
+- **Best Poster Presentation Award**
+- **Leadership Academy badge**, Moody School of Graduate and Advanced Studies, SMU (2026)
 
 Technical Focus
 ======
