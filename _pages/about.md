@@ -25,7 +25,7 @@ Technical Focus
 
 **Reinforcement Learning.** Deep and multi-agent reinforcement learning (DQN, MADDPG, MAPPO, QMIX) for traffic signal control, autonomous driving, robot coordination, and drone fleet routing.
 
-**Computer Vision.** Vehicle detection and tracking (YOLOv11, ByteTrack) for traffic monitoring, evaluated under rain, snow, and low light.
+**Computer Vision.** Vehicle detection with YOLOv11 and multi-object tracking with ByteTrack, DeepSORT, StrongSORT, BoT-SORT, Deep OC-SORT, and Hybrid-SORT for traffic monitoring, evaluated under rain, snow, and low light.
 
 **Digital Twin Simulation.** Simulation testbeds in SUMO, CARLA, and Unity for validating vision-based traffic measurements against known ground truth.
 
