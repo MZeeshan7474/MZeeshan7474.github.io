@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "CV"
+hide_title: true
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -21,6 +22,8 @@ Research experience
 ======
 * Graduate Research Assistant, Lyle School of Engineering, Southern Methodist University (Jan 2024 to present)
   * Vision-based traffic monitoring, reinforcement learning for traffic signal control, and digital twin simulation
+* AI Data Trainer and QA (Coding Expert), Invisible Technologies, USA, remote (Aug 2023 to Oct 2023)
+  * Evaluated and refined AI-generated code in Python, JavaScript, HTML/CSS, and C++ for correctness, consistency, and instruction following
 * Data and Research Specialist, Travel Radar, London, UK, remote (Sep 2022 to Mar 2023)
   * Data collection, mining, analysis, and research to support aviation-focused content and decisions
 * Data Science Researcher, Capital University of Science and Technology, Islamabad (Oct 2020 to Nov 2021)
