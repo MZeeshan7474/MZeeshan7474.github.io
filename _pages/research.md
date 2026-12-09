@@ -43,9 +43,13 @@ Selected Work
 
 Ongoing Work
 ------
-* **Multi-agent reinforcement learning for autonomous driving.** A comparison of MADDPG, MAPPO, and QMIX in the CARLA simulator under adversarial scenarios, with explainability analysis of the learned policies.
-* **Hybrid rule and reinforcement learning control for delivery drone fleets.** A fleet simulator with wind, battery limits, and no-fly zones in which a learned policy works alongside a rule-based dispatcher. The manuscript is under review, and the code will be released after publication.
-* **Driver-assistance failures in consumer complaints.** Classification of failure types from NHTSA complaint text. The manuscript is in revision, and the code is public.
+**Research Assistant and Teaching Assistant**, Southern Methodist University, Dallas, TX (January 2024 to present)
+
+*FHWA-funded project: Interpretable Context-Aware AI for Real-Time Intersection Detection and Signal Optimization*
+
+* Lead technical development of a federally funded FHWA research project integrating computer vision, multi-object tracking, digital twins, and reinforcement learning.
+* Engineer reusable Python workflows for model inference, object tracking, data processing, simulation control, experiment management, and interval-level validation.
+* Design experiments across changing demand and adverse-weather conditions; translate results into peer-reviewed publications, presentations, reproducible code, and student demonstrations.
 
 Preprint
 ------
