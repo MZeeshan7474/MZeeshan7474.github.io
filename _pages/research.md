@@ -27,6 +27,20 @@ Text Mining and Applied Machine Learning
 ------
 My earlier and ongoing work includes defect discovery from consumer reviews and complaints, disaster damage assessment from social media posts, open-world intrusion detection with conformal prediction, and passenger demand forecasting for airline routes.
 
+Selected Work
+------
+**Computer vision for traffic under adverse conditions.** Compared computer vision models for detecting traffic objects across a range of environmental conditions, to show where camera-based monitoring holds up and where it degrades. Published in *Transportation Research Record* (2026).
+
+**A digital twin for checking camera-based traffic measures.** Built a simulation framework in which the true traffic state is known, so that vision-based performance measures can be validated systematically. Available as a preprint: *Trustworthy AI for Traffic Monitoring: A Digital-Twin Framework for Systematic Validation of Vision-Based Performance Analytics*.
+
+**Vehicle safety complaints at scale.** Built a pipeline that screens about 2.2 million NHTSA consumer complaints down to 14,384 driver-assistance records, with a 2,000-complaint sample labeled by five annotators under a written protocol, and trained classifiers for failure types. Code is public on GitHub.
+
+**Explainable prediction for electric vehicles.** Designed compact feature sets for predicting official EPA range, tested them with ablation and out-of-group validation, and built a second framework that translates range labels between regulatory test standards. Published in the *International Journal of Data Science and Analytics* and *Discover Vehicles* (2026).
+
+**Intrusion detection that knows when it does not know.** Developed an open-world detector for zero-day network attacks that abstains on unfamiliar traffic using conformal prediction, calibrated to operational false-alarm limits. Published in the *Journal of Computer Virology and Hacking Techniques* (2026).
+
+**Rule-based control versus learned control.** A series of open simulations that ask the same question in different settings: when does a learned policy beat a well-tuned rule? Covered so far: emergency vehicle signal corridors in SUMO, warehouse robot coordination, and knowledge sharing between racing agents.
+
 Ongoing Work
 ------
 * **Multi-agent reinforcement learning for autonomous driving.** A comparison of MADDPG, MAPPO, and QMIX in the CARLA simulator under adversarial scenarios, with explainability analysis of the learned policies.
