@@ -1,15 +1,17 @@
 ---
 permalink: /
-title: "About Me"
+title: "About"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a PhD candidate in the Lyle School of Engineering at Southern Methodist University, advised by Dr. Khaled Abdelghany. I build and test machine learning systems for transportation: cameras that measure traffic, reinforcement learning controllers that time signals, and simulations that check whether either one can be trusted before it reaches a real intersection.
+Zeeshan Younas is a PhD researcher at Southern Methodist University (SMU) who works on artificial intelligence for intelligent transportation systems. He holds a master's degree in computer science. His research focuses on reinforcement learning, computer vision, natural language processing, digital twins, explainable AI, and autonomous vehicles, with an emphasis on building systems that stay reliable under real-world operating conditions.
 
-I also publish on explainable machine learning for electric vehicles, smart grids, network security, and text mining.
+As a Research Assistant on an FHWA-funded project, he develops AI-driven methods for real-time traffic perception and adaptive signal control. This work combines computer vision, reinforcement learning, and simulation-based digital twins. His research has led to peer-reviewed publications in transportation, machine learning, electric vehicles, autonomous systems, and explainable AI.
+
+His research interests include trustworthy AI, intelligent transportation systems, autonomous mobility, reinforcement learning, computer vision, natural language processing, digital twins, and explainable machine learning.
 
 At a Glance
 ======
@@ -34,9 +36,9 @@ Recent Publications
 - Operationally calibrated open-world zero-day intrusion detection using hybrid conformal abstention. *Journal of Computer Virology and Hacking Techniques*, 2026.
 - A protocol-aware learning framework for harmonizing and translating official electric vehicle range labels across regulatory standards. *Discover Vehicles*, 2026.
 
-See the full list on the [Publications](/publications/) page, and my work in more detail on the [Research](/research/) and [Projects](/portfolio/) pages.
+The full list is on the [Publications](/publications/) page. The [Research](/research/) and [Projects](/portfolio/) pages describe the work in more detail.
 
 Contact
 ======
 
-I welcome research collaborations. Email me at [zyounas@smu.edu](mailto:zyounas@smu.edu).
+For research collaborations, email [zyounas@smu.edu](mailto:zyounas@smu.edu).
