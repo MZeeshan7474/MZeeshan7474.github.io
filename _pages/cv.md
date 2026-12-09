@@ -19,8 +19,12 @@ Education
 
 Research experience
 ======
-* Graduate Research Assistant, Lyle School of Engineering, Southern Methodist University
+* Graduate Research Assistant, Lyle School of Engineering, Southern Methodist University (Jan 2024 to present)
   * Vision-based traffic monitoring, reinforcement learning for traffic signal control, and digital twin simulation
+* Data and Research Specialist, Travel Radar, London, UK, remote (Sep 2022 to Mar 2023)
+  * Data collection, mining, analysis, and research to support aviation-focused content and decisions
+* Data Science Researcher, Capital University of Science and Technology, Islamabad (Oct 2020 to Nov 2021)
+  * Built domain-specific lexicons and natural language processing workflows to identify cell-phone defects from online reviews, supporting peer-reviewed research
 
 Skills
 ======
