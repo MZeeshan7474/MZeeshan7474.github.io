@@ -25,9 +25,10 @@ Technical Focus
 
 - **Reinforcement Learning:** DQN, MADDPG, MAPPO, and QMIX for signal control and multi-agent coordination
 - **Computer Vision:** YOLOv11 detection with ByteTrack, DeepSORT, StrongSORT, BoT-SORT, Deep OC-SORT, and Hybrid-SORT tracking
-- **Digital Twin Simulation:** SUMO, CARLA, and Unity
+- **Digital Twin Simulation:** SUMO, VISSIM, and CARLA for traffic and driving simulation; Unity and Unreal Engine for 3D environments
 - **Explainable AI:** SHAP and LIME
-- **Natural Language Processing:** BERT-based text mining for defect discovery
+- **Natural Language Processing:** text mining for defect discovery
+- **Textual and Contextual Features:** contextual features from BERT, RoBERTa, and word2vec; textual features from part-of-speech tags, smoke-word and domain-specific lexicons, discrete emotions, and sentiment; built with Hugging Face Transformers and NLTK
 
 Recent Publications
 ======
