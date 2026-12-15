@@ -56,7 +56,3 @@ Ongoing Work
 * Lead technical development of a federally funded FHWA research project integrating computer vision, multi-object tracking, digital twins, and reinforcement learning.
 * Engineer reusable Python workflows for model inference, object tracking, data processing, simulation control, experiment management, and interval-level validation.
 * Design experiments across changing demand and adverse-weather conditions; translate results into peer-reviewed publications, presentations, reproducible code, and student demonstrations.
-
-Preprint
-------
-* Z. Younas and K. Abdelghany, "Trustworthy AI for Traffic Monitoring: A Digital-Twin Framework for Systematic Validation of Vision-Based Performance Analytics," SSRN, 2026. [doi.org/10.2139/ssrn.7454776](https://doi.org/10.2139/ssrn.7454776)
