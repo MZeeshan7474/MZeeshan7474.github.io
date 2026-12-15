@@ -11,23 +11,44 @@ author_profile: true
 
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
+{% assign priority_publications = "/publication/2026-05-24-trr-traffic-object-detection|/publication/2026-10-27-discover-ai-airline-forecasting|/publication/2026-07-14-ijdsa-ev-epa-range|/publication/2026-01-12-ijit-smart-grid-fraud" | split: "|" %}
+
+<!-- Display selected papers first, then remaining papers in the existing order. -->
 {% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
+  {% for category in site.publication_category %}
+    {% assign category_posts = site.publications | where: "category", category[0] %}
+    {% if category_posts.size > 0 %}
+      <h2>{{ category[1].title }}</h2><hr />
+      {% for priority_url in priority_publications %}
+        {% for post in category_posts %}
+          {% if post.permalink == priority_url %}
+            {% include archive-single.html %}
+          {% endif %}
+        {% endfor %}
+      {% endfor %}
+      {% for post in site.publications reversed %}
+        {% if post.category != category[0] %}
+          {% continue %}
+        {% endif %}
+        {% if priority_publications contains post.permalink %}
+          {% continue %}
+        {% endif %}
+        {% include archive-single.html %}
+      {% endfor %}
+    {% endif %}
   {% endfor %}
 {% else %}
+  {% for priority_url in priority_publications %}
+    {% for post in site.publications %}
+      {% if post.permalink == priority_url %}
+        {% include archive-single.html %}
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
   {% for post in site.publications reversed %}
+    {% if priority_publications contains post.permalink %}
+      {% continue %}
+    {% endif %}
     {% include archive-single.html %}
   {% endfor %}
 {% endif %}
