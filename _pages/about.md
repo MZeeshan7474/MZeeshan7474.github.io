@@ -20,7 +20,7 @@ Featured Research Project
 
 **PANORAMA: AI for Safer and More Efficient Traffic Intersections**
 
-I am currently working as a Graduate Research Assistant on PANORAMA, a three-year, **$1.2 million research project funded by the Federal Highway Administration (FHWA)** at SMU, led by Professor Khaled Abdelghany. My work focuses on integrating computer vision, multi-object tracking, digital twins, and reinforcement learning to develop and evaluate adaptive traffic signal control under varying traffic and environmental conditions.
+I am currently working as a Graduate Research Assistant on PANORAMA, a three-year, **$1.2 million research project funded by the Federal Highway Administration (FHWA)** at SMU, led by Professor Khaled Abdelghany. Our contributions focus on computer vision, multi-object tracking, digital twins, and reinforcement learning for adaptive traffic signal control under varying traffic and environmental conditions.
 
 **Official project coverage**
 
