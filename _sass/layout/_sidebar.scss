@@ -329,7 +329,7 @@
 /* Profile link refinement */
 .sidebar .author__urls {
   li {
-    font-size: 0.92rem;
+    font-size: 1rem;
     line-height: 1.45;
     white-space: normal;
     overflow-wrap: break-word;
@@ -345,12 +345,12 @@
     display: flex;
     align-items: center;
     gap: 9px;
-    min-height: 34px;
+    min-height: 38px;
     margin: 0;
     padding: 5px;
     box-sizing: border-box;
     border-radius: 6px;
-    font-size: 0.98rem;
+    font-size: 1.08rem;
     font-weight: 500;
     line-height: 1.35;
     transition: background-color 150ms ease, color 150ms ease;
@@ -371,7 +371,7 @@
     padding: 0;
     margin: 0;
     text-align: center;
-    font-size: 1.15em;
+    font-size: 1.22em;
     vertical-align: -0.08em;
   }
   .author__desktop .icon-pad-right {
