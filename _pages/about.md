@@ -15,6 +15,20 @@ As a Research Assistant on an FHWA-funded project, he develops AI-driven methods
 
 His research interests include trustworthy AI, intelligent transportation systems, autonomous mobility, reinforcement learning, computer vision, natural language processing, digital twins, and explainable machine learning.
 
+Featured Research Project
+======
+
+**PANORAMA: AI for Safer and More Efficient Traffic Intersections**
+
+Graduate Research Assistant on a three-year, **$1.2 million FHWA-funded research project** at SMU, led by Professor Khaled Abdelghany. His contributions focus on computer vision, multi-object tracking, digital twins, and reinforcement learning for adaptive traffic signal control under varying traffic and environmental conditions.
+
+**Official project coverage**
+
+- **SMU Research News:** [AI to Make Traffic Intersections Safer, More Efficient](https://www.smu.edu/news/research/ai-to-make-traffic-intersections-safer)
+- **FHWA Official Fact Sheet:** [Using Artificial Intelligence to Improve Safety for Vulnerable Road Users](https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-24-080.pdf) (FHWA-HRT-24-080, July 2024; PANORAMA, pp. 1–3)
+
+[Explore the project](/portfolio/#panorama)
+
 At a Glance
 ======
 
