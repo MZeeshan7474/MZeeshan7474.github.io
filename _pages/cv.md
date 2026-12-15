@@ -19,7 +19,7 @@ Education
 * M.S. in Computer Science, Capital University of Science and Technology, Islamabad
   * Specialization: Data Science
   * Thesis: *Defect Identification for Cell Phones Using Product Reviews*
-  * Later published in [*Expert Systems with Applications*](https://www.sciencedirect.com/science/article/pii/S0957417423007388) (2023)
+  * Later published in [*Expert Systems with Applications*](https://www.sciencedirect.com/science/article/pii/S0957417423007388)
 * M.Sc. in Information Technology, University of Central Punjab
 * Bachelor in Information Technology and Management, University of Central Punjab
 
