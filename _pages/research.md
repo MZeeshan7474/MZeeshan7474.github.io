@@ -5,7 +5,13 @@ permalink: /research/
 author_profile: true
 ---
 
-My research asks a practical question: when a city relies on machine learning to see and control traffic, how do we know the system is right? I work on the full chain, from the camera to the controller to the evidence that both behave as intended.
+My research focuses on developing trustworthy, interpretable, and robust artificial intelligence systems for intelligent transportation, autonomous mobility, and real-world decision-making. I work at the intersection of machine learning, deep learning, reinforcement learning, computer vision, natural language processing, digital twins, and explainable AI. A central objective of my research is to understand not only how well AI models perform, but also how reliably they generalize to unseen conditions, how their decisions can be explained, and how they can support safe and equitable outcomes.
+
+At Southern Methodist University (SMU), I am currently working as a Graduate Research Assistant on PANORAMA, a **$1.2 million research project funded by the Federal Highway Administration (FHWA)**. Our research integrates computer vision, multi-object tracking, simulation-based digital twins, and deep reinforcement learning to develop and evaluate adaptive traffic signal control systems. We investigate the full process, from vehicle detection and traffic performance measurement to intelligent signal control, with particular attention to changing traffic demand, adverse weather, illumination, perception uncertainty, and fairness in traffic signal decisions.
+
+Beyond transportation, my research includes explainable machine learning for electric vehicle range prediction and smart grid fraud detection, open-world cybersecurity and zero-day intrusion detection, natural language processing for product defects and vehicle safety complaints, and airline passenger traffic forecasting. Across these applications, I emphasize rigorous experimental validation, model interpretability, uncertainty assessment, and reproducible computational methods. My broader goal is to bridge AI methodology and practical engineering applications by developing data-driven systems that are accurate, transparent, and reliable under real-world operating conditions.
+
+Learn more about our [FHWA-funded research project](/portfolio/#panorama), explore my [research publications](/publications/), or view my [open-source projects on GitHub](https://github.com/MZeeshan7474).
 
 Vision-Based Traffic Monitoring
 ------
