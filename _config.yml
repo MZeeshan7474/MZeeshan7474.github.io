@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Zeeshan Younas"
+title                    : "M. Zeeshan Younas"
 title_separator          : "-"
-name                     : &name "Zeeshan Younas"
-description              : &description "Zeeshan Younas, PhD candidate at Southern Methodist University. Research on machine learning, computer vision, and reinforcement learning for intelligent transportation systems."
+name                     : &name "M. Zeeshan Younas"
+description              : &description "M. Zeeshan Younas, PhD candidate at Southern Methodist University. Research on machine learning, computer vision, and reinforcement learning for intelligent transportation systems."
 url                      : https://mzeeshan7474.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "MZeeshan7474/MZeeshan7474.github.io"
@@ -23,7 +23,7 @@ repository               : "MZeeshan7474/MZeeshan7474.github.io"
 author:
   # Biographic information
   avatar           : "profile.jpg"
-  name             : "Zeeshan Younas"
+  name             : "M. Zeeshan Younas"
   pronouns         : # example: "she/her"  
   bio              : "PhD Scholar, Lyle School of Engineering, Southern Methodist University"
   location         : "Dallas, Texas, US"
