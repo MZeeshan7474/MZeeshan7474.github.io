@@ -9,11 +9,11 @@ redirect_from:
 
 <img src="/images/mustang.png" alt="" style="float: right; width: 280px; max-width: 40%; margin: 0 0 1em 1.5em;">
 
-Zeeshan Younas is a PhD researcher at Southern Methodist University (SMU) who works on artificial intelligence for intelligent transportation systems. He holds a master's degree in computer science. His research focuses on reinforcement learning, computer vision, natural language processing, digital twins, explainable AI, and autonomous vehicles, with an emphasis on building systems that stay reliable under real-world operating conditions.
+I am a PhD researcher at Southern Methodist University (SMU), working on artificial intelligence for intelligent transportation systems. I hold a master's degree in computer science. My research focuses on reinforcement learning, computer vision, natural language processing, digital twins, explainable AI, and autonomous vehicles, with an emphasis on building systems that remain reliable under real-world operating conditions.
 
-As a Research Assistant on an FHWA-funded project, he develops AI-driven methods for real-time traffic perception and adaptive signal control. This work combines computer vision, reinforcement learning, and simulation-based digital twins. His research has led to peer-reviewed publications in transportation, machine learning, electric vehicles, autonomous systems, and explainable AI.
+As a Research Assistant on an FHWA-funded project, I develop AI-driven methods for real-time traffic perception and adaptive signal control. This work combines computer vision, reinforcement learning, and simulation-based digital twins. My research has led to peer-reviewed publications in transportation, machine learning, electric vehicles, autonomous systems, and explainable AI.
 
-His research interests include trustworthy AI, intelligent transportation systems, autonomous mobility, reinforcement learning, computer vision, natural language processing, digital twins, and explainable machine learning.
+My research interests include trustworthy AI, intelligent transportation systems, autonomous mobility, reinforcement learning, computer vision, natural language processing, digital twins, and explainable machine learning.
 
 Featured Research Project
 ======
