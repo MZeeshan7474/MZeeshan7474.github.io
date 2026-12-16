@@ -19,8 +19,8 @@ Education
 * M.S. in Computer Science, [Capital University of Science and Technology](https://www.cust.edu.pk/), Islamabad, Pakistan
   * Specialization: Data Science
   * Thesis: *Defect Identification for Cell Phones Using Product Reviews*, later published in [*Expert Systems with Applications*](https://www.sciencedirect.com/science/article/pii/S0957417423007388)
-* M.Sc. in Information Technology, [University of Central Punjab](https://ucp.edu.pk/), Lahore, Pakistan
-* Bachelor in Information Technology and Management, [University of Central Punjab](https://ucp.edu.pk/), Lahore, Pakistan
+* M.Sc. in Information Technology, [University of Central Punjab](https://horizon.ucp.edu.pk/web/login), Lahore, Pakistan
+* Bachelor in Information Technology and Management, [University of Central Punjab](https://horizon.ucp.edu.pk/web/login), Lahore, Pakistan
 
 Research experience
 ======
