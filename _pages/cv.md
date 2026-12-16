@@ -12,15 +12,15 @@ redirect_from:
 
 Education
 ======
-* Ph.D. in Computer Science, Southern Methodist University, Dallas, Texas, USA (in progress; expected 2027)
+* Ph.D. in Computer Science, [Southern Methodist University](https://www.smu.edu/), Dallas, Texas, USA (in progress; expected 2027)
   * Specialization: Artificial Intelligence (AI)
   * Minor: Transportation
   * Dissertation: *An Integrated Computer Vision and Machine Learning Framework for Adaptive Signal Control with an Equity Perspective*
-* M.S. in Computer Science, Capital University of Science and Technology, Islamabad, Pakistan
+* M.S. in Computer Science, [Capital University of Science and Technology](https://www.cust.edu.pk/), Islamabad, Pakistan
   * Specialization: Data Science
   * Thesis: *Defect Identification for Cell Phones Using Product Reviews*, later published in [*Expert Systems with Applications*](https://www.sciencedirect.com/science/article/pii/S0957417423007388)
-* M.Sc. in Information Technology, University of Central Punjab, Lahore, Pakistan
-* Bachelor in Information Technology and Management, University of Central Punjab, Lahore, Pakistan
+* M.Sc. in Information Technology, [University of Central Punjab](https://ucp.edu.pk/), Lahore, Pakistan
+* Bachelor in Information Technology and Management, [University of Central Punjab](https://ucp.edu.pk/), Lahore, Pakistan
 
 Research experience
 ======
