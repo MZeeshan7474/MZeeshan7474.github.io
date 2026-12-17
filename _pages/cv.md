@@ -18,7 +18,7 @@ Education
   * Dissertation: *An Integrated Computer Vision and Machine Learning Framework for Adaptive Signal Control with an Equity Perspective*
 * M.S. in Computer Science, [Capital University of Science and Technology](https://www.cust.edu.pk/), Islamabad, Pakistan
   * Specialization: Data Science
-  * Thesis: *Defect Identification for Cell Phones Using Product Reviews*, later published in [*Expert Systems with Applications*](https://www.sciencedirect.com/science/article/pii/S0957417423007388)
+  * Dissertation: *Defect Identification for Cell Phones Using Product Reviews*, later published in [*Expert Systems with Applications*](https://www.sciencedirect.com/science/article/pii/S0957417423007388)
 * M.Sc. in Information Technology, [University of Central Punjab](https://horizon.ucp.edu.pk/web/login), Lahore, Pakistan
 * Bachelor in Information Technology and Management, [University of Central Punjab](https://horizon.ucp.edu.pk/web/login), Lahore, Pakistan
 
