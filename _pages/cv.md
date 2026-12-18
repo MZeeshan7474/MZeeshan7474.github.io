@@ -35,7 +35,18 @@ Research experience
 
 Skills
 ======
-* Machine learning: deep reinforcement learning (DQN, MADDPG, MAPPO, QMIX), computer vision (YOLO; trackers: ByteTrack, DeepSORT, StrongSORT, BoT-SORT, Deep OC-SORT, Hybrid-SORT), natural language processing (BERT), explainable AI (SHAP, LIME)
+* **Deep Reinforcement Learning (DRL):**
+  * Deep Q-Network (DQN)
+  * Multi-Agent Deep Deterministic Policy Gradient (MADDPG)
+  * Multi-Agent Proximal Policy Optimization (MAPPO)
+  * QMIX (monotonic value function factorization for multi-agent reinforcement learning)
+* **Computer Vision (CV):**
+  * Object detection: YOLO
+  * Multi-object tracking: ByteTrack, DeepSORT, StrongSORT, BoT-SORT, Deep OC-SORT, Hybrid-SORT
+* **Natural Language Processing (NLP):**
+  * Language models and word embeddings: BERT, RoBERTa, Word2Vec
+  * Textual, contextual, and linguistic feature engineering; domain-specific lexicons and smoke-word models
+* **Explainable AI (XAI):** SHAP, LIME
 * Simulation: SUMO, CARLA, Unity3D, Unreal Engine, PTV Vissim
 * Programming and tools: Python, PyTorch, Hugging Face Transformers, SQL, Git
 
