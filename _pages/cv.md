@@ -36,7 +36,7 @@ Research experience
 Skills
 ======
 * Machine learning: deep reinforcement learning (DQN, MADDPG, MAPPO, QMIX), computer vision (YOLO; trackers: ByteTrack, DeepSORT, StrongSORT, BoT-SORT, Deep OC-SORT, Hybrid-SORT), natural language processing (BERT), explainable AI (SHAP, LIME)
-* Simulation: SUMO, CARLA, Unity
+* Simulation: SUMO, CARLA, Unity3D, Unreal Engine, PTV Vissim
 * Programming and tools: Python, PyTorch, Hugging Face Transformers, SQL, Git
 
 Publications
