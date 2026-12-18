@@ -45,6 +45,7 @@ Skills
 * **Natural Language Processing (NLP):**
   * Language models and word embeddings: BERT, RoBERTa, Word2Vec
   * Textual, contextual, and linguistic feature engineering; domain-specific lexicons and smoke-word models
+  * Sentiment analysis
 * **Explainable AI (XAI):** SHAP, LIME
 * Simulation: SUMO, CARLA, Unity3D, Unreal Engine, PTV Vissim
 * Programming and tools: Python, PyTorch, Hugging Face Transformers, SQL, Git
