@@ -41,7 +41,7 @@ Skills
   * Multi-Agent Proximal Policy Optimization (MAPPO)
 * **Computer Vision (CV):**
   * Object detection: YOLO
-  * Multi-object tracking: ByteTrack, DeepSORT, StrongSORT, BoT-SORT, Deep OC-SORT, Hybrid-SORT
+  * Multi-object tracking: ByteTrack, DeepSORT, StrongSORT, BoT-SORT, Hybrid-SORT
 * **Natural Language Processing (NLP):**
   * Language models and word embeddings: BERT, RoBERTa, Word2Vec
   * Textual, contextual, and linguistic feature engineering; domain-specific lexicons and smoke-word models
