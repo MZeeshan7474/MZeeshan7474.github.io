@@ -39,7 +39,6 @@ Skills
   * Deep Q-Network (DQN)
   * Multi-Agent Deep Deterministic Policy Gradient (MADDPG)
   * Multi-Agent Proximal Policy Optimization (MAPPO)
-  * QMIX (monotonic value function factorization for multi-agent reinforcement learning)
 * **Computer Vision (CV):**
   * Object detection: YOLO
   * Multi-object tracking: ByteTrack, DeepSORT, StrongSORT, BoT-SORT, Deep OC-SORT, Hybrid-SORT
