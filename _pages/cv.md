@@ -59,16 +59,36 @@ Publications
 Service
 ======
 * Reviewer, IEEE Open Journal of Intelligent Transportation Systems
-* Certificate of Reviewing, IEEE (2025)
-* Certificate of Reviewing, Elsevier (2023)
 
-Certifications
+Licenses & Certifications
 ======
-* Moody School Leadership Academy, Moody School of Graduate and Advanced Studies, SMU (2026)
-* Responsible Conduct of Research: Engineering and Computing, CITI Program (2025)
-* Data Analytics and Business Intelligence, Virtual University (2023)
-* Introduction to Microsoft Azure Cloud Services, Microsoft (2022)
-* SQL for Data Science, University of California, Davis (2022)
-* Data Analytics Methods for Marketing, Meta (2022)
-* Data Analysis with Python, IBM (2022)
-* Share Data Through the Art of Visualization, Google (2022)
+* **Moody School Leadership Academy**, Moody School of Graduate and Advanced Studies, SMU (Issued Jun 2026)
+* **Responsible Conduct of Research (RCR) - Engineering and Computing**, CITI Program (Issued Oct 2025; expires Oct 2029)
+  * Credential ID: 73086324
+* **Certificate of Reviewing**, IEEE (Issued Aug 2025)
+* **Certificate of Reviewing**, Elsevier (Issued Feb 2023)
+* **Data Analytics and Business Intelligence**, Virtual University (Issued Feb 2023)
+  * Credential ID: YYQ2FNAMK
+* **Introduction to Microsoft Azure Cloud Services**, Microsoft (Issued Nov 2022)
+  * Credential ID: YL4QVDEA6TXR
+* **SQL for Data Science**, University of California, Davis (Issued Nov 2022)
+  * Credential ID: DZCTHX4BHWUZ
+* **Data Analytics Methods for Marketing**, Meta (Issued Oct 2022)
+  * Credential ID: MTLGSFZL7QVU
+* **Data Analysis with Python**, IBM (Issued Oct 2022)
+  * Credential ID: DC93785CQWSA
+* **Share Data Through the Art of Visualization**, Google (Issued Oct 2022)
+  * Credential ID: 53L636UXKUGS
+* **Introduction to Linux**, LinkedIn (Issued Sep 2022)
+  * Credential ID: ATRHKTWiIoQuPpBWtXZvlWMerrEH
+* **GitHub for Data Scientists**, LinkedIn (Issued Sep 2022)
+  * Credential ID: AcSg2VCcXUq7moxy80o3heDC76D5
+* **SQL: Data Reporting and Analysis**, LinkedIn (Issued Sep 2022)
+  * Credential ID: AVEN3zm7HQTbp-IjXNw_Nl_1kh4A
+* **Python for Data Science**, Udemy (Issued Jun 2022)
+  * Credential ID: UC-01f36649-daf1-4b86-b265-a0f458a0b2f3
+* **Amazon Web Services Big Data Specialty**, Capital University of Science & Technology (Issued Aug 2021)
+* **Microsoft Excel - Learn MS Excel for Data Analysis**, Udemy (Issued Aug 2021)
+  * Credential ID: UC-dc282453-e70e-4c31-90ef-e0161403fb79
+* **Machine Learning & Deep Learning in Python & R**, Udemy (Issued Oct 2020)
+  * Credential ID: UC-c02e8364-8bba-41cc-96af-949ccd1d5a39
