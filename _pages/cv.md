@@ -64,31 +64,31 @@ Licenses & Certifications
 ======
 * **Moody School Leadership Academy**, Moody School of Graduate and Advanced Studies, SMU (Issued Jun 2026)
 * **Responsible Conduct of Research (RCR) - Engineering and Computing**, CITI Program (Issued Oct 2025; expires Oct 2029)
-  * Credential ID: 73086324
+  * Credential ID: [73086324](https://support.citiprogram.org/s/article/How-do-I-access-download-or-share-my-CITI-Program-completion-certificate-or-report) (CITI certificate sharing instructions; individual verification link not provided)
 * **Certificate of Reviewing**, IEEE (Issued Aug 2025)
 * **Certificate of Reviewing**, Elsevier (Issued Feb 2023)
 * **Data Analytics and Business Intelligence**, Virtual University (Issued Feb 2023)
-  * Credential ID: YYQ2FNAMK
+  * Credential ID: [YYQ2FNAMK](https://www.digiskills.pk/verify/) (enter the ID on the verification page)
 * **Introduction to Microsoft Azure Cloud Services**, Microsoft (Issued Nov 2022)
-  * Credential ID: YL4QVDEA6TXR
+  * Credential ID: [YL4QVDEA6TXR](https://www.coursera.org/verify/YL4QVDEA6TXR)
 * **SQL for Data Science**, University of California, Davis (Issued Nov 2022)
-  * Credential ID: DZCTHX4BHWUZ
+  * Credential ID: [DZCTHX4BHWUZ](https://www.coursera.org/verify/DZCTHX4BHWUZ)
 * **Data Analytics Methods for Marketing**, Meta (Issued Oct 2022)
-  * Credential ID: MTLGSFZL7QVU
+  * Credential ID: [MTLGSFZL7QVU](https://www.coursera.org/verify/MTLGSFZL7QVU)
 * **Data Analysis with Python**, IBM (Issued Oct 2022)
-  * Credential ID: DC93785CQWSA
+  * Credential ID: [DC93785CQWSA](https://www.coursera.org/verify/DC93785CQWSA)
 * **Share Data Through the Art of Visualization**, Google (Issued Oct 2022)
-  * Credential ID: 53L636UXKUGS
+  * Credential ID: [53L636UXKUGS](https://www.coursera.org/verify/53L636UXKUGS)
 * **Introduction to Linux**, LinkedIn (Issued Sep 2022)
-  * Credential ID: ATRHKTWiIoQuPpBWtXZvlWMerrEH
+  * Credential ID: [ATRHKTWiIoQuPpBWtXZvlWMerrEH](https://www.linkedin.com/learning/certificates/ATRHKTWiIoQuPpBWtXZvlWMerrEH)
 * **GitHub for Data Scientists**, LinkedIn (Issued Sep 2022)
-  * Credential ID: AcSg2VCcXUq7moxy80o3heDC76D5
+  * Credential ID: [AcSg2VCcXUq7moxy80o3heDC76D5](https://www.linkedin.com/learning/certificates/AcSg2VCcXUq7moxy80o3heDC76D5)
 * **SQL: Data Reporting and Analysis**, LinkedIn (Issued Sep 2022)
-  * Credential ID: AVEN3zm7HQTbp-IjXNw_Nl_1kh4A
+  * Credential ID: [AVEN3zm7HQTbp-IjXNw_Nl_1kh4A](https://www.linkedin.com/learning/certificates/AVEN3zm7HQTbp-IjXNw_Nl_1kh4A)
 * **Python for Data Science**, Udemy (Issued Jun 2022)
-  * Credential ID: UC-01f36649-daf1-4b86-b265-a0f458a0b2f3
+  * Credential ID: [UC-01f36649-daf1-4b86-b265-a0f458a0b2f3](https://www.udemy.com/certificate/UC-01f36649-daf1-4b86-b265-a0f458a0b2f3/)
 * **Amazon Web Services Big Data Specialty**, Capital University of Science & Technology (Issued Aug 2021)
 * **Microsoft Excel - Learn MS Excel for Data Analysis**, Udemy (Issued Aug 2021)
-  * Credential ID: UC-dc282453-e70e-4c31-90ef-e0161403fb79
+  * Credential ID: [UC-dc282453-e70e-4c31-90ef-e0161403fb79](https://www.udemy.com/certificate/UC-dc282453-e70e-4c31-90ef-e0161403fb79/)
 * **Machine Learning & Deep Learning in Python & R**, Udemy (Issued Oct 2020)
-  * Credential ID: UC-c02e8364-8bba-41cc-96af-949ccd1d5a39
+  * Credential ID: [UC-c02e8364-8bba-41cc-96af-949ccd1d5a39](https://www.udemy.com/certificate/UC-c02e8364-8bba-41cc-96af-949ccd1d5a39/)
