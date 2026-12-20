@@ -92,3 +92,7 @@ Licenses & Certifications
   * Credential ID: [UC-dc282453-e70e-4c31-90ef-e0161403fb79](https://www.udemy.com/certificate/UC-dc282453-e70e-4c31-90ef-e0161403fb79/)
 * **Machine Learning & Deep Learning in Python & R**, Udemy (Issued Oct 2020)
   * Credential ID: [UC-c02e8364-8bba-41cc-96af-949ccd1d5a39](https://www.udemy.com/certificate/UC-c02e8364-8bba-41cc-96af-949ccd1d5a39/)
+
+### Visitor Locations
+
+<a href="https://info.flagcounter.com/B6rA"><img src="https://s05.flagcounter.com/count2/B6rA/bg_FFFFFF/txt_000000/border_CCCCCC/columns_3/maxflags_12/viewers_0/labels_0/pageviews_0/flags_0/percent_0/" alt="Visitor locations" style="border: 0; max-width: 100%; height: auto;"></a>
