@@ -1,22 +1,53 @@
 <style>
   .homepage-research-hero {
+    --hero-surface: linear-gradient(116deg, #f5f9fc 0%, #edf4fa 57%, #f9e9ed 100%);
+    --hero-border: #c9d6e5;
+    --hero-name: #132745;
+    --hero-role: #263e5a;
+    --hero-muted: #526d86;
+    --hero-accent: #b71038;
+    --hero-grid: rgba(86, 126, 172, .10);
+    --hero-tag-bg: rgba(255, 255, 255, .72);
+    --hero-tag-border: #c6d5e5;
+    --hero-tag-text: #29496b;
+    --hero-shadow: rgba(28, 51, 77, .08);
+    --hero-glow: rgba(209, 23, 57, .22);
+    --hero-pulse: rgba(234, 34, 70, .36);
+    --hero-image-filter: saturate(1.12) drop-shadow(0 0 6px var(--hero-glow));
     box-sizing: border-box;
     position: relative;
     isolation: isolate;
     overflow: hidden;
     display: grid;
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.78fr) minmax(0, 1fr);
     align-items: center;
-    gap: 0.85rem;
+    gap: clamp(.65rem, 1.3vw, 1.2rem);
     margin: 0 0 1.65rem;
-    padding: 1.55rem 1.45rem;
-    min-height: 15.5rem;
-    border: 1px solid #355879;
-    border-radius: 0.9rem;
-    background: radial-gradient(ellipse at 88% 50%, rgba(55, 139, 180, .24), transparent 55%), linear-gradient(125deg, #172b47 0%, #0c192e 58%, #081322 100%);
-    box-shadow: 0 12px 28px rgba(11, 25, 47, .17);
-    color: #edf6ff;
+    padding: clamp(1rem, 2.3vw, 1.65rem);
+    min-height: 14rem;
+    border: 1px solid var(--hero-border);
+    border-radius: .9rem;
+    background: var(--hero-surface);
+    box-shadow: 0 8px 24px var(--hero-shadow);
+    color: var(--hero-name);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    container-type: inline-size;
+  }
+  html[data-theme="dark"] .homepage-research-hero {
+    --hero-surface: radial-gradient(ellipse at 89% 50%, rgba(175, 26, 60, .13), transparent 50%), linear-gradient(116deg, #0f2034 0%, #131b2b 58%, #181521 100%);
+    --hero-border: #354a61;
+    --hero-name: #f2f6ff;
+    --hero-role: #d0dfee;
+    --hero-muted: #a9c1d9;
+    --hero-accent: #ff6b80;
+    --hero-grid: rgba(117, 173, 224, .10);
+    --hero-tag-bg: rgba(80, 135, 185, .10);
+    --hero-tag-border: #385a77;
+    --hero-tag-text: #d7e8f8;
+    --hero-shadow: rgba(0, 0, 0, .24);
+    --hero-glow: rgba(255, 45, 75, .45);
+    --hero-pulse: rgba(255, 92, 120, .61);
+    --hero-image-filter: saturate(1.18) brightness(1.15) drop-shadow(0 0 9px var(--hero-glow));
   }
   .homepage-research-hero::before {
     content: "";
@@ -24,31 +55,107 @@
     z-index: -1;
     inset: 0;
     pointer-events: none;
-    background-image: linear-gradient(rgba(135, 181, 228, .075) 1px, transparent 1px), linear-gradient(90deg, rgba(135, 181, 228, .075) 1px, transparent 1px);
-    background-size: 28px 28px;
-    mask-image: linear-gradient(90deg, transparent 0%, #000 35%);
+    background-image: linear-gradient(var(--hero-grid) 1px, transparent 1px), linear-gradient(90deg, var(--hero-grid) 1px, transparent 1px);
+    background-size: 26px 26px;
+    mask-image: linear-gradient(90deg, transparent 34%, #000 73%);
   }
-  .homepage-hero-copy { position: relative; min-width: 0; padding-left: .85rem; border-left: 3px solid #63e6ff; }
-  .homepage-hero-copy .homepage-hero-eyebrow { color: #83e8ff; font-size: .68rem; font-weight: 700; letter-spacing: .115em; line-height: 1.4; margin: 0 0 .48rem; text-transform: uppercase; }
+  .homepage-hero-copy {
+    min-width: 0;
+    padding: .25rem 0 .25rem .8rem;
+    border-left: 3px solid var(--hero-accent);
+  }
+  .homepage-hero-copy .homepage-hero-eyebrow {
+    color: var(--hero-accent);
+    font-size: .69rem;
+    font-weight: 750;
+    letter-spacing: .10em;
+    line-height: 1.4;
+    margin: 0 0 .55rem;
+    text-transform: uppercase;
+  }
   .homepage-hero-copy .homepage-hero-name {
-    margin: 0 0 .5rem; color: #f3f8ff; font-size: clamp(1.6rem, 2.85vw, 2.45rem);
-    font-weight: 750; line-height: 1.13; letter-spacing: -.045em; overflow-wrap: anywhere;
+    margin: 0 0 .4rem;
+    color: var(--hero-name);
+    font-size: clamp(1.6rem, 3.2vw, 2.55rem);
+    font-size: clamp(1.6rem, 4.8cqi, 2.55rem);
+    font-weight: 770;
+    line-height: 1.13;
+    letter-spacing: -.037em;
+    overflow-wrap: break-word;
   }
-  .homepage-hero-copy .homepage-hero-role { margin: 0 0 .2rem; color: #d5e6fb; font-size: clamp(.9rem, 1.4vw, 1.12rem); line-height: 1.45; font-weight: 650; }
-  .homepage-hero-copy .homepage-hero-university { color: #a8c3dc; font-size: .82rem; line-height: 1.45; margin: .24rem 0 .85rem; }
-  .homepage-hero-topics { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; margin: 0; }
-  .homepage-hero-topics span { display: inline-block; border: 1px solid rgba(99, 230, 255, .29); border-radius: .36rem; padding: .27rem .46rem; background: rgba(99, 230, 255, .065); color: #bcf0fd; font-size: .65rem; font-weight: 600; line-height: 1.25; }
-  .homepage-hero-network { display: block; width: 100%; height: auto; max-width: 19rem; margin: 0 auto; overflow: visible; }
-  .homepage-hero-node { animation: homepage-node-glow 2s ease-in-out infinite; }
-  @keyframes homepage-node-glow { 0%, 100% { fill: #10243e; } 45% { fill: #3d91aa; } }
+  .homepage-hero-copy .homepage-hero-role {
+    margin: 0 0 .16rem;
+    color: var(--hero-role);
+    font-size: clamp(.92rem, 2.35cqi, 1.2rem);
+    line-height: 1.4;
+    font-weight: 680;
+  }
+  .homepage-hero-copy .homepage-hero-university {
+    color: var(--hero-muted);
+    font-size: .81rem;
+    line-height: 1.5;
+    margin: .15rem 0 .8rem;
+  }
+  .homepage-hero-topics {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .32rem;
+    margin: 0;
+  }
+  .homepage-hero-topics span {
+    display: inline-block;
+    border: 1px solid var(--hero-tag-border);
+    border-radius: .35rem;
+    padding: .28rem .47rem;
+    background: var(--hero-tag-bg);
+    color: var(--hero-tag-text);
+    font-size: .66rem;
+    font-weight: 620;
+    line-height: 1.25;
+  }
+  .homepage-hero-mustang {
+    position: relative;
+    width: min(100%, 17rem);
+    aspect-ratio: 640 / 607;
+    margin: 0 auto;
+    isolation: isolate;
+  }
+  .homepage-hero-mustang img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    max-width: none;
+    margin: 0;
+    filter: var(--hero-image-filter);
+  }
+  .homepage-hero-mustang::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(135deg, transparent 31%, var(--hero-pulse) 46%, #fff 49%, var(--hero-pulse) 52%, transparent 67%);
+    background-size: 310% 310%;
+    background-position: 100% 100%;
+    -webkit-mask: url('{{ "/images/mustang.png" | relative_url }}') center / contain no-repeat;
+    mask: url('{{ "/images/mustang.png" | relative_url }}') center / contain no-repeat;
+    animation: mustang-signal-sweep 5s ease-in-out infinite;
+    opacity: .8;
+  }
+  @keyframes mustang-signal-sweep {
+    0% { background-position: 100% 100%; opacity: 0; }
+    15% { opacity: .65; }
+    65% { opacity: .8; }
+    85%, 100% { background-position: 0% 0%; opacity: 0; }
+  }
   @media (max-width: 700px) {
-    .homepage-research-hero { grid-template-columns: minmax(0, 1fr); gap: .9rem; padding: 1.15rem; min-height: 0; }
-    .homepage-hero-copy .homepage-hero-name { font-size: clamp(1.65rem, 6.5vw, 2.3rem); }
-    .homepage-hero-network { width: min(100%, 15.5rem); }
+    .homepage-research-hero { grid-template-columns: minmax(0, 1fr); gap: .65rem; padding: 1.15rem; min-height: 0; }
+    .homepage-hero-copy .homepage-hero-name { font-size: clamp(1.7rem, 6.5cqi, 2.3rem); }
+    .homepage-hero-mustang { width: min(58%, 12rem); }
   }
   @media (prefers-reduced-motion: reduce) {
-    .homepage-hero-node { animation: none; }
-    .homepage-hero-packet { display: none; }
+    .homepage-hero-mustang::after { display: none; animation: none; }
   }
 </style>
 <section class="homepage-research-hero" aria-label="Academic introduction">
@@ -61,61 +168,7 @@
       <span>Reinforcement Learning</span><span>Computer Vision</span><span>Trustworthy AI</span><span>Digital Twins</span>
     </div>
   </div>
-  <svg class="homepage-hero-network" xmlns="http://www.w3.org/2000/svg" viewBox="-8 -17 280 248" role="img" aria-label="Illustrative neural network with animated signals flowing from input through hidden layers to output">
-    <defs>
-      <radialGradient id="homepageNetworkHalo"><stop stop-color="#63e6ff" stop-opacity=".12"/><stop offset="1" stop-color="#63e6ff" stop-opacity="0"/></radialGradient>
-    </defs>
-    <ellipse cx="132" cy="116" rx="135" ry="116" fill="url(#homepageNetworkHalo)"/>
-    <circle cx="133" cy="119" r="104" fill="none" stroke="#739dd3" stroke-opacity=".18" stroke-dasharray="3 7"/>
-    <circle cx="133" cy="119" r="85" fill="none" stroke="#739dd3" stroke-opacity=".12"/>
-    <g font-family="Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle" letter-spacing="1">
-      <text x="30" y="-2" fill="#83e8ff">INPUT</text><text x="130" y="-2" fill="#c9bcff">HIDDEN</text><text x="236" y="-2" fill="#a5f2d5">OUTPUT</text>
-    </g>
-    <path d="M30 63L130 28" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M30 63L130 89" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M30 63L130 150" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M30 63L130 211" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M30 120L130 28" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M30 120L130 89" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M30 120L130 150" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M30 120L130 211" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M30 177L130 28" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M30 177L130 89" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M30 177L130 150" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M30 177L130 211" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M130 28L236 81" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M130 28L236 171" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M130 89L236 81" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M130 89L236 171" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M130 150L236 81" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M130 150L236 171" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M130 211L236 81" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
-<path d="M130 211L236 171" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
-    <path d="M4 63L30 63" stroke="#6be5ff" stroke-opacity=".38" stroke-width="1.4"/><g class="homepage-hero-packet" opacity="0"><circle r="3" fill="#6be5ff"/><animateMotion path="M4 63L30 63" dur=".8s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur=".8s" begin="0.00s" repeatCount="indefinite"/></g>
-<path d="M4 120L30 120" stroke="#6be5ff" stroke-opacity=".38" stroke-width="1.4"/><g class="homepage-hero-packet" opacity="0"><circle r="3" fill="#6be5ff"/><animateMotion path="M4 120L30 120" dur=".8s" begin="0.18s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur=".8s" begin="0.18s" repeatCount="indefinite"/></g>
-<path d="M4 177L30 177" stroke="#6be5ff" stroke-opacity=".38" stroke-width="1.4"/><g class="homepage-hero-packet" opacity="0"><circle r="3" fill="#6be5ff"/><animateMotion path="M4 177L30 177" dur=".8s" begin="0.36s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur=".8s" begin="0.36s" repeatCount="indefinite"/></g>
-<path d="M236 81L263 81" stroke="#79ecc1" stroke-opacity=".38" stroke-width="1.4"/><g class="homepage-hero-packet" opacity="0"><circle r="3" fill="#79ecc1"/><animateMotion path="M236 81L263 81" dur=".8s" begin="0.54s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur=".8s" begin="0.54s" repeatCount="indefinite"/></g>
-<path d="M236 171L263 171" stroke="#79ecc1" stroke-opacity=".38" stroke-width="1.4"/><g class="homepage-hero-packet" opacity="0"><circle r="3" fill="#79ecc1"/><animateMotion path="M236 171L263 171" dur=".8s" begin="0.72s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur=".8s" begin="0.72s" repeatCount="indefinite"/></g>
-    <g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#6be5ff" opacity=".16"/><circle r="2.8" fill="#91f1ff"/><animateMotion dur="1.55s" begin="0.00s" repeatCount="indefinite" path="M30 63L130 28"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.55s" begin="0.00s" repeatCount="indefinite"/></g>
-<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#6be5ff" opacity=".16"/><circle r="2.8" fill="#91f1ff"/><animateMotion dur="1.55s" begin="0.16s" repeatCount="indefinite" path="M30 63L130 89"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.55s" begin="0.16s" repeatCount="indefinite"/></g>
-<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#6be5ff" opacity=".16"/><circle r="2.8" fill="#91f1ff"/><animateMotion dur="1.55s" begin="0.32s" repeatCount="indefinite" path="M30 120L130 89"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.55s" begin="0.32s" repeatCount="indefinite"/></g>
-<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#6be5ff" opacity=".16"/><circle r="2.8" fill="#91f1ff"/><animateMotion dur="1.55s" begin="0.48s" repeatCount="indefinite" path="M30 120L130 150"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.55s" begin="0.48s" repeatCount="indefinite"/></g>
-<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#6be5ff" opacity=".16"/><circle r="2.8" fill="#91f1ff"/><animateMotion dur="1.55s" begin="0.64s" repeatCount="indefinite" path="M30 177L130 150"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.55s" begin="0.64s" repeatCount="indefinite"/></g>
-<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#6be5ff" opacity=".16"/><circle r="2.8" fill="#91f1ff"/><animateMotion dur="1.55s" begin="0.80s" repeatCount="indefinite" path="M30 177L130 211"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.55s" begin="0.80s" repeatCount="indefinite"/></g>
-<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#bcaeff" opacity=".16"/><circle r="2.8" fill="#c4b7ff"/><animateMotion dur="1.4s" begin="0.80s" repeatCount="indefinite" path="M130 28L236 81"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.4s" begin="0.80s" repeatCount="indefinite"/></g>
-<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#bcaeff" opacity=".16"/><circle r="2.8" fill="#c4b7ff"/><animateMotion dur="1.4s" begin="0.96s" repeatCount="indefinite" path="M130 89L236 81"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.4s" begin="0.96s" repeatCount="indefinite"/></g>
-<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#bcaeff" opacity=".16"/><circle r="2.8" fill="#c4b7ff"/><animateMotion dur="1.4s" begin="1.12s" repeatCount="indefinite" path="M130 89L236 171"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.4s" begin="1.12s" repeatCount="indefinite"/></g>
-<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#bcaeff" opacity=".16"/><circle r="2.8" fill="#c4b7ff"/><animateMotion dur="1.4s" begin="1.28s" repeatCount="indefinite" path="M130 150L236 81"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.4s" begin="1.28s" repeatCount="indefinite"/></g>
-<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#bcaeff" opacity=".16"/><circle r="2.8" fill="#c4b7ff"/><animateMotion dur="1.4s" begin="1.44s" repeatCount="indefinite" path="M130 150L236 171"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.4s" begin="1.44s" repeatCount="indefinite"/></g>
-<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#bcaeff" opacity=".16"/><circle r="2.8" fill="#c4b7ff"/><animateMotion dur="1.4s" begin="1.60s" repeatCount="indefinite" path="M130 211L236 171"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.4s" begin="1.60s" repeatCount="indefinite"/></g>
-    <g><circle cx="30" cy="63" r="13" fill="#63e6ff" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 0.00s" cx="30" cy="63" r="7" fill="#10243e" stroke="#63e6ff" stroke-width="2"/><circle cx="30" cy="63" r="2.4" fill="#93f1ff"/></g>
-<g><circle cx="30" cy="120" r="13" fill="#63e6ff" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 0.16s" cx="30" cy="120" r="7" fill="#10243e" stroke="#63e6ff" stroke-width="2"/><circle cx="30" cy="120" r="2.4" fill="#93f1ff"/></g>
-<g><circle cx="30" cy="177" r="13" fill="#63e6ff" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 0.32s" cx="30" cy="177" r="7" fill="#10243e" stroke="#63e6ff" stroke-width="2"/><circle cx="30" cy="177" r="2.4" fill="#93f1ff"/></g>
-<g><circle cx="130" cy="28" r="13" fill="#b1a1ff" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 0.48s" cx="130" cy="28" r="7" fill="#10243e" stroke="#b1a1ff" stroke-width="2"/><circle cx="130" cy="28" r="2.4" fill="#d2c6ff"/></g>
-<g><circle cx="130" cy="89" r="13" fill="#b1a1ff" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 0.64s" cx="130" cy="89" r="7" fill="#10243e" stroke="#b1a1ff" stroke-width="2"/><circle cx="130" cy="89" r="2.4" fill="#d2c6ff"/></g>
-<g><circle cx="130" cy="150" r="13" fill="#b1a1ff" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 0.80s" cx="130" cy="150" r="7" fill="#10243e" stroke="#b1a1ff" stroke-width="2"/><circle cx="130" cy="150" r="2.4" fill="#d2c6ff"/></g>
-<g><circle cx="130" cy="211" r="13" fill="#b1a1ff" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 0.96s" cx="130" cy="211" r="7" fill="#10243e" stroke="#b1a1ff" stroke-width="2"/><circle cx="130" cy="211" r="2.4" fill="#d2c6ff"/></g>
-<g><circle cx="236" cy="81" r="13" fill="#79ecc1" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 1.12s" cx="236" cy="81" r="7" fill="#10243e" stroke="#79ecc1" stroke-width="2"/><circle cx="236" cy="81" r="2.4" fill="#a9f9d7"/></g>
-<g><circle cx="236" cy="171" r="13" fill="#79ecc1" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 1.28s" cx="236" cy="171" r="7" fill="#10243e" stroke="#79ecc1" stroke-width="2"/><circle cx="236" cy="171" r="2.4" fill="#a9f9d7"/></g>
-  </svg>
+  <div class="homepage-hero-mustang">
+    <img src="{{ '/images/mustang.png' | relative_url }}" width="640" height="607" alt="SMU Mustang in a red digital wireframe" fetchpriority="high">
+  </div>
 </section>
