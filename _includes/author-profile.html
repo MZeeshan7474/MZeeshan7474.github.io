@@ -20,8 +20,12 @@
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
 
-  <div class="author__urls-wrapper">
-    <button class="btn btn--inverse">Follow</button>
+  <button type="button" class="author-contact-toggle" aria-expanded="false"
+          aria-controls="author-contact-links"
+          onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')">
+    Contact Info
+  </button>
+  <div class="author__urls-wrapper" id="author-contact-links">
     <ul class="author__urls social-icons">
       <!-- Font Awesome icons / Biographic information  -->
       {% if author.location %}

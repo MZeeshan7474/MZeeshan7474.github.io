@@ -7,12 +7,6 @@
    ========================================================================== */
 
 .sidebar {
-  // Keep the mobile Follow menu above the homepage banner.
-  @media screen and (max-width: ($large - 1px)) {
-    position: relative;
-    z-index: 1;
-  }
-
   -webkit-transform: translate3d(0, 0 , 0);
           transform: translate3d(0, 0 , 0);
 
@@ -391,4 +385,74 @@
   .fa-researchgate { color: #009b86; }
   .fa-github { color: var(--global-text-color); }
   .fa-linkedin { color: #0a66c2; }
+}
+
+.author-contact-toggle {
+  display: none;
+}
+
+@media screen and (max-width: ($large - 1px)) {
+  .sidebar .author-contact-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 44px;
+    margin: 14px 0 0;
+    padding: 8px 14px;
+    border: 1px solid var(--global-border-color);
+    border-radius: 10px;
+    background: var(--global-bg-color);
+    color: var(--global-text-color);
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-sizing: border-box;
+
+    &::after {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border: solid currentColor;
+      border-width: 0 2px 2px 0;
+      transform: translateY(-2px) rotate(45deg);
+    }
+
+    &[aria-expanded="true"]::after {
+      transform: translateY(2px) rotate(225deg);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--global-link-color);
+      outline-offset: 2px;
+    }
+  }
+
+  .author-contact-toggle + .author__urls-wrapper {
+    display: none;
+  }
+
+  .author-contact-toggle[aria-expanded="true"] + .author__urls-wrapper {
+    display: block;
+    position: static;
+    cursor: default;
+  }
+
+  .sidebar .author__urls {
+    display: block;
+    position: static;
+    z-index: auto;
+    margin: 6px 0 0;
+    padding: 4px 8px;
+    border-radius: 10px;
+    box-shadow: none;
+
+    &::before, &::after { display: none; }
+    li { margin: 0; }
+    li > a { min-height: 44px; }
+    li:not(.author__desktop) + li:not(.author__desktop) {
+      border-top: 1px solid var(--global-border-color);
+    }
+  }
 }
