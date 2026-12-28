@@ -1,0 +1,121 @@
+<style>
+  .homepage-research-hero {
+    box-sizing: border-box;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 0.85rem;
+    margin: 0 0 1.65rem;
+    padding: 1.55rem 1.45rem;
+    min-height: 15.5rem;
+    border: 1px solid #355879;
+    border-radius: 0.9rem;
+    background: radial-gradient(ellipse at 88% 50%, rgba(55, 139, 180, .24), transparent 55%), linear-gradient(125deg, #172b47 0%, #0c192e 58%, #081322 100%);
+    box-shadow: 0 12px 28px rgba(11, 25, 47, .17);
+    color: #edf6ff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  }
+  .homepage-research-hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    pointer-events: none;
+    background-image: linear-gradient(rgba(135, 181, 228, .075) 1px, transparent 1px), linear-gradient(90deg, rgba(135, 181, 228, .075) 1px, transparent 1px);
+    background-size: 28px 28px;
+    mask-image: linear-gradient(90deg, transparent 0%, #000 35%);
+  }
+  .homepage-hero-copy { position: relative; min-width: 0; padding-left: .85rem; border-left: 3px solid #63e6ff; }
+  .homepage-hero-copy .homepage-hero-eyebrow { color: #83e8ff; font-size: .68rem; font-weight: 700; letter-spacing: .115em; line-height: 1.4; margin: 0 0 .48rem; text-transform: uppercase; }
+  .homepage-hero-copy .homepage-hero-name {
+    margin: 0 0 .5rem; color: #f3f8ff; font-size: clamp(1.6rem, 2.85vw, 2.45rem);
+    font-weight: 750; line-height: 1.13; letter-spacing: -.045em; overflow-wrap: anywhere;
+  }
+  .homepage-hero-copy .homepage-hero-role { margin: 0 0 .2rem; color: #d5e6fb; font-size: clamp(.9rem, 1.4vw, 1.12rem); line-height: 1.45; font-weight: 650; }
+  .homepage-hero-copy .homepage-hero-university { color: #a8c3dc; font-size: .82rem; line-height: 1.45; margin: .24rem 0 .85rem; }
+  .homepage-hero-topics { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; margin: 0; }
+  .homepage-hero-topics span { display: inline-block; border: 1px solid rgba(99, 230, 255, .29); border-radius: .36rem; padding: .27rem .46rem; background: rgba(99, 230, 255, .065); color: #bcf0fd; font-size: .65rem; font-weight: 600; line-height: 1.25; }
+  .homepage-hero-network { display: block; width: 100%; height: auto; max-width: 19rem; margin: 0 auto; overflow: visible; }
+  .homepage-hero-node { animation: homepage-node-glow 2s ease-in-out infinite; }
+  @keyframes homepage-node-glow { 0%, 100% { fill: #10243e; } 45% { fill: #3d91aa; } }
+  @media (max-width: 700px) {
+    .homepage-research-hero { grid-template-columns: minmax(0, 1fr); gap: .9rem; padding: 1.15rem; min-height: 0; }
+    .homepage-hero-copy .homepage-hero-name { font-size: clamp(1.65rem, 6.5vw, 2.3rem); }
+    .homepage-hero-network { width: min(100%, 15.5rem); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .homepage-hero-node { animation: none; }
+    .homepage-hero-packet { display: none; }
+  }
+</style>
+<section class="homepage-research-hero" aria-label="Academic introduction">
+  <div class="homepage-hero-copy">
+    <p class="homepage-hero-eyebrow">Artificial Intelligence / Research</p>
+    <div class="homepage-hero-name">M. Zeeshan Younas</div>
+    <p class="homepage-hero-role">PhD Scholar in Computer Science</p>
+    <p class="homepage-hero-university">Southern Methodist University &middot; Dallas, Texas, USA</p>
+    <div class="homepage-hero-topics" aria-label="Research interests">
+      <span>Reinforcement Learning</span><span>Computer Vision</span><span>Trustworthy AI</span><span>Digital Twins</span>
+    </div>
+  </div>
+  <svg class="homepage-hero-network" xmlns="http://www.w3.org/2000/svg" viewBox="-8 -17 280 248" role="img" aria-label="Illustrative neural network with animated signals flowing from input through hidden layers to output">
+    <defs>
+      <radialGradient id="homepageNetworkHalo"><stop stop-color="#63e6ff" stop-opacity=".12"/><stop offset="1" stop-color="#63e6ff" stop-opacity="0"/></radialGradient>
+    </defs>
+    <ellipse cx="132" cy="116" rx="135" ry="116" fill="url(#homepageNetworkHalo)"/>
+    <circle cx="133" cy="119" r="104" fill="none" stroke="#739dd3" stroke-opacity=".18" stroke-dasharray="3 7"/>
+    <circle cx="133" cy="119" r="85" fill="none" stroke="#739dd3" stroke-opacity=".12"/>
+    <g font-family="Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle" letter-spacing="1">
+      <text x="30" y="-2" fill="#83e8ff">INPUT</text><text x="130" y="-2" fill="#c9bcff">HIDDEN</text><text x="236" y="-2" fill="#a5f2d5">OUTPUT</text>
+    </g>
+    <path d="M30 63L130 28" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M30 63L130 89" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M30 63L130 150" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M30 63L130 211" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M30 120L130 28" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M30 120L130 89" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M30 120L130 150" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M30 120L130 211" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M30 177L130 28" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M30 177L130 89" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M30 177L130 150" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M30 177L130 211" stroke="#83d9ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M130 28L236 81" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M130 28L236 171" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M130 89L236 81" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M130 89L236 171" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M130 150L236 81" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M130 150L236 171" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M130 211L236 81" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
+<path d="M130 211L236 171" stroke="#b1a1ff" stroke-opacity=".23" stroke-width="1.3"/>
+    <path d="M4 63L30 63" stroke="#6be5ff" stroke-opacity=".38" stroke-width="1.4"/><g class="homepage-hero-packet" opacity="0"><circle r="3" fill="#6be5ff"/><animateMotion path="M4 63L30 63" dur=".8s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur=".8s" begin="0.00s" repeatCount="indefinite"/></g>
+<path d="M4 120L30 120" stroke="#6be5ff" stroke-opacity=".38" stroke-width="1.4"/><g class="homepage-hero-packet" opacity="0"><circle r="3" fill="#6be5ff"/><animateMotion path="M4 120L30 120" dur=".8s" begin="0.18s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur=".8s" begin="0.18s" repeatCount="indefinite"/></g>
+<path d="M4 177L30 177" stroke="#6be5ff" stroke-opacity=".38" stroke-width="1.4"/><g class="homepage-hero-packet" opacity="0"><circle r="3" fill="#6be5ff"/><animateMotion path="M4 177L30 177" dur=".8s" begin="0.36s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur=".8s" begin="0.36s" repeatCount="indefinite"/></g>
+<path d="M236 81L263 81" stroke="#79ecc1" stroke-opacity=".38" stroke-width="1.4"/><g class="homepage-hero-packet" opacity="0"><circle r="3" fill="#79ecc1"/><animateMotion path="M236 81L263 81" dur=".8s" begin="0.54s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur=".8s" begin="0.54s" repeatCount="indefinite"/></g>
+<path d="M236 171L263 171" stroke="#79ecc1" stroke-opacity=".38" stroke-width="1.4"/><g class="homepage-hero-packet" opacity="0"><circle r="3" fill="#79ecc1"/><animateMotion path="M236 171L263 171" dur=".8s" begin="0.72s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur=".8s" begin="0.72s" repeatCount="indefinite"/></g>
+    <g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#6be5ff" opacity=".16"/><circle r="2.8" fill="#91f1ff"/><animateMotion dur="1.55s" begin="0.00s" repeatCount="indefinite" path="M30 63L130 28"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.55s" begin="0.00s" repeatCount="indefinite"/></g>
+<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#6be5ff" opacity=".16"/><circle r="2.8" fill="#91f1ff"/><animateMotion dur="1.55s" begin="0.16s" repeatCount="indefinite" path="M30 63L130 89"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.55s" begin="0.16s" repeatCount="indefinite"/></g>
+<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#6be5ff" opacity=".16"/><circle r="2.8" fill="#91f1ff"/><animateMotion dur="1.55s" begin="0.32s" repeatCount="indefinite" path="M30 120L130 89"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.55s" begin="0.32s" repeatCount="indefinite"/></g>
+<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#6be5ff" opacity=".16"/><circle r="2.8" fill="#91f1ff"/><animateMotion dur="1.55s" begin="0.48s" repeatCount="indefinite" path="M30 120L130 150"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.55s" begin="0.48s" repeatCount="indefinite"/></g>
+<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#6be5ff" opacity=".16"/><circle r="2.8" fill="#91f1ff"/><animateMotion dur="1.55s" begin="0.64s" repeatCount="indefinite" path="M30 177L130 150"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.55s" begin="0.64s" repeatCount="indefinite"/></g>
+<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#6be5ff" opacity=".16"/><circle r="2.8" fill="#91f1ff"/><animateMotion dur="1.55s" begin="0.80s" repeatCount="indefinite" path="M30 177L130 211"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.55s" begin="0.80s" repeatCount="indefinite"/></g>
+<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#bcaeff" opacity=".16"/><circle r="2.8" fill="#c4b7ff"/><animateMotion dur="1.4s" begin="0.80s" repeatCount="indefinite" path="M130 28L236 81"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.4s" begin="0.80s" repeatCount="indefinite"/></g>
+<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#bcaeff" opacity=".16"/><circle r="2.8" fill="#c4b7ff"/><animateMotion dur="1.4s" begin="0.96s" repeatCount="indefinite" path="M130 89L236 81"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.4s" begin="0.96s" repeatCount="indefinite"/></g>
+<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#bcaeff" opacity=".16"/><circle r="2.8" fill="#c4b7ff"/><animateMotion dur="1.4s" begin="1.12s" repeatCount="indefinite" path="M130 89L236 171"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.4s" begin="1.12s" repeatCount="indefinite"/></g>
+<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#bcaeff" opacity=".16"/><circle r="2.8" fill="#c4b7ff"/><animateMotion dur="1.4s" begin="1.28s" repeatCount="indefinite" path="M130 150L236 81"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.4s" begin="1.28s" repeatCount="indefinite"/></g>
+<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#bcaeff" opacity=".16"/><circle r="2.8" fill="#c4b7ff"/><animateMotion dur="1.4s" begin="1.44s" repeatCount="indefinite" path="M130 150L236 171"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.4s" begin="1.44s" repeatCount="indefinite"/></g>
+<g class="homepage-hero-packet" opacity="0"><circle r="6" fill="#bcaeff" opacity=".16"/><circle r="2.8" fill="#c4b7ff"/><animateMotion dur="1.4s" begin="1.60s" repeatCount="indefinite" path="M130 211L236 171"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.82;1" dur="1.4s" begin="1.60s" repeatCount="indefinite"/></g>
+    <g><circle cx="30" cy="63" r="13" fill="#63e6ff" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 0.00s" cx="30" cy="63" r="7" fill="#10243e" stroke="#63e6ff" stroke-width="2"/><circle cx="30" cy="63" r="2.4" fill="#93f1ff"/></g>
+<g><circle cx="30" cy="120" r="13" fill="#63e6ff" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 0.16s" cx="30" cy="120" r="7" fill="#10243e" stroke="#63e6ff" stroke-width="2"/><circle cx="30" cy="120" r="2.4" fill="#93f1ff"/></g>
+<g><circle cx="30" cy="177" r="13" fill="#63e6ff" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 0.32s" cx="30" cy="177" r="7" fill="#10243e" stroke="#63e6ff" stroke-width="2"/><circle cx="30" cy="177" r="2.4" fill="#93f1ff"/></g>
+<g><circle cx="130" cy="28" r="13" fill="#b1a1ff" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 0.48s" cx="130" cy="28" r="7" fill="#10243e" stroke="#b1a1ff" stroke-width="2"/><circle cx="130" cy="28" r="2.4" fill="#d2c6ff"/></g>
+<g><circle cx="130" cy="89" r="13" fill="#b1a1ff" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 0.64s" cx="130" cy="89" r="7" fill="#10243e" stroke="#b1a1ff" stroke-width="2"/><circle cx="130" cy="89" r="2.4" fill="#d2c6ff"/></g>
+<g><circle cx="130" cy="150" r="13" fill="#b1a1ff" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 0.80s" cx="130" cy="150" r="7" fill="#10243e" stroke="#b1a1ff" stroke-width="2"/><circle cx="130" cy="150" r="2.4" fill="#d2c6ff"/></g>
+<g><circle cx="130" cy="211" r="13" fill="#b1a1ff" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 0.96s" cx="130" cy="211" r="7" fill="#10243e" stroke="#b1a1ff" stroke-width="2"/><circle cx="130" cy="211" r="2.4" fill="#d2c6ff"/></g>
+<g><circle cx="236" cy="81" r="13" fill="#79ecc1" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 1.12s" cx="236" cy="81" r="7" fill="#10243e" stroke="#79ecc1" stroke-width="2"/><circle cx="236" cy="81" r="2.4" fill="#a9f9d7"/></g>
+<g><circle cx="236" cy="171" r="13" fill="#79ecc1" fill-opacity=".11"/><circle class="homepage-hero-node" style="animation-delay: 1.28s" cx="236" cy="171" r="7" fill="#10243e" stroke="#79ecc1" stroke-width="2"/><circle cx="236" cy="171" r="2.4" fill="#a9f9d7"/></g>
+  </svg>
+</section>
