@@ -7,6 +7,12 @@
    ========================================================================== */
 
 .sidebar {
+  // Keep the mobile Follow menu above the homepage banner.
+  @media screen and (max-width: ($large - 1px)) {
+    position: relative;
+    z-index: 1;
+  }
+
   -webkit-transform: translate3d(0, 0 , 0);
           transform: translate3d(0, 0 , 0);
 
