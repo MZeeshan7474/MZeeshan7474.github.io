@@ -50,8 +50,8 @@ Recent Publications
 ======
 
 - Traffic Object Detection Across Diverse Environmental Conditions: Comparative Performance Evaluation of Computer-Vision Models. *Transportation Research Record*, 2026.
-- Operationally calibrated open-world zero-day intrusion detection using hybrid conformal abstention. *Journal of Computer Virology and Hacking Techniques*, 2026.
-- A protocol-aware learning framework for harmonizing and translating official electric vehicle range labels across regulatory standards. *Discover Vehicles*, 2026.
+- Explainable machine learning for electric vehicle EPA range prediction: compact feature design, ablation analysis, and out-of-group validation. *International Journal of Data Science and Analytics*, 2026.
+- Capacity and competition aware machine learning for airline route passenger traffic forecasting and operational decision support. *Discover Artificial Intelligence*, 2026.
 
 The full list is on the [Publications](/publications/) page. The [Research](/research/) and [Projects](/portfolio/) pages describe the work in more detail.
 
