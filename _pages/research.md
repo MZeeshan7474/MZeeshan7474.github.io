@@ -3,6 +3,7 @@ layout: single
 title: "Research"
 permalink: /research/
 author_profile: true
+homepage_banner: true
 ---
 
 My research focuses on developing trustworthy, interpretable, and robust artificial intelligence systems for intelligent transportation, autonomous mobility, and real-world decision-making. I work at the intersection of machine learning, deep learning, reinforcement learning, computer vision, natural language processing, digital twins, and explainable AI. A central objective of my research is to understand not only how well AI models perform, but also how reliably they generalize to unseen conditions, how their decisions can be explained, and how they can support safe and equitable outcomes.

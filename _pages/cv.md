@@ -4,6 +4,7 @@ title: "CV"
 hide_title: true
 permalink: /cv/
 author_profile: true
+homepage_banner: true
 redirect_from:
   - /resume
 ---
