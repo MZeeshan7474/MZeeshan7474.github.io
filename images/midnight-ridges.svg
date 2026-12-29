@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#050b15"/><stop offset="1" stop-color="#0c192b"/>
+    </linearGradient>
+    <linearGradient id="ridge" x2=".9" y2=".5">
+      <stop stop-color="#0a1525"/><stop offset="1" stop-color="#081222"/>
+    </linearGradient>
+    <linearGradient id="valley" x2="1" y2=".25">
+      <stop stop-color="#0a192e"/><stop offset="1" stop-color="#0e233c"/>
+    </linearGradient>
+    <linearGradient id="near" x2="1" y2=".3">
+      <stop stop-color="#102742"/><stop offset="1" stop-color="#122f50"/>
+    </linearGradient>
+  </defs>
+  <rect width="1536" height="1024" fill="url(#sky)"/>
+  <path fill="url(#ridge)" d="M0 298 183 241 316 297 520 229 915 331 1250 209 1452 331 1536 298V1024H0Z"/>
+  <path fill="#0b1b31" d="M0 472 244 381 551 579 804 516 1046 576 1353 477 1536 541V1024H0Z"/>
+  <path fill="url(#valley)" d="M0 681 134 622 505 723 882 640 1206 739 1536 619V1024H0Z"/>
+  <path fill="url(#near)" d="M0 836 66 807 201 855 342 809 550 887 835 816 1128 742 1302 778 1536 704V1024H0Z"/>
+  <path fill="#143555" d="M0 1024H208L401 982 461 990 849 897 1050 951 1419 873 1536 905V1024Z"/>
+</svg>

@@ -1,0 +1,57 @@
+/* Midnight Navy is shared by all pages using the default layout. */
+html.midnight {
+  color-scheme: dark;
+  --global-base-color: #a8dfff;
+  --global-bg-color: #080f1c;
+  --global-footer-bg-color: #070f1d;
+  --global-border-color: #354f6a;
+  --global-dark-border-color: #55718c;
+  --global-code-background-color: #101e33;
+  --global-code-text-color: #e4f2ff;
+  --global-fig-caption-color: #c0d4e8;
+  --global-link-color: #a9dfff;
+  --global-link-color-hover: #e1f5ff;
+  --global-link-color-visited: #bfdaff;
+  --global-masthead-link-color: #f4f8ff;
+  --global-masthead-link-color-hover: #a9dfff;
+  --global-text-color: #eef5ff;
+  --global-text-color-light: #ccdaeb;
+  --global-thead-color: #203d5e;
+  background: #060d19;
+  isolation: isolate;
+}
+html.midnight body { background: transparent; }
+html.midnight::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: #081222 url("../../images/midnight-ridges.svg") center / 100% 100% no-repeat;
+}
+.midnight .masthead { --global-bg-color: #050b15; }
+.midnight .masthead::after { background: #172b41; }
+.midnight .masthead__menu-item.selected a { border-bottom-color: #a9dfff; }
+.midnight .greedy-nav .visible-links a::before { background: #a9dfff; }
+.midnight .greedy-nav .hidden-links { background: #080f1c; }
+.midnight .greedy-nav .hidden-links a:hover { background: #1b3652; color: white; }
+.midnight .sidebar .author__avatar img { border: 2px solid #98cdef; padding: 0; box-sizing: border-box; }
+.midnight .sidebar .author__urls .icon-pad-right { color: #a9dfff; }
+.midnight .sidebar .author__urls li > a { color: #edf6ff; }
+.midnight .sidebar .author__urls li > a:hover,
+.midnight .sidebar .author__urls li > a:focus-visible { background: #1c3855; }
+.midnight .sidebar .author-contact-toggle { border-color: #5785a8; background: #0e2036; }
+.midnight .sidebar .author-contact-toggle::after { color: #a9dfff; }
+.midnight .page__title, .midnight .archive__title, .midnight .author__name,
+.midnight .page__content h1, .midnight .page__content h2 { color: #f7faff; }
+.midnight .page__content h3, .midnight .archive h2, .midnight .archive__item-title a,
+.midnight .page__content p > strong:only-child { color: #b1e1ff; }
+.midnight .page__content a, .midnight .archive a { text-underline-offset: .16em; }
+.midnight a:focus-visible, .midnight button:focus-visible { outline: 2px solid #b6e5ff; outline-offset: 3px; }
+.midnight .page__footer { border-top: 1px solid #243f5d; }
+@media (max-width: 924px) {
+  .midnight .sidebar .author__urls { background: #0c1c30; }
+}
+@media print {
+  html.midnight::before { display: none; }
+}

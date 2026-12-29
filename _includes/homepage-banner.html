@@ -1,19 +1,19 @@
 <style>
   .homepage-research-hero {
-    --hero-surface: linear-gradient(116deg, #f5f9fc 0%, #edf4fa 57%, #f9e9ed 100%);
-    --hero-border: #c9d6e5;
-    --hero-name: #132745;
-    --hero-role: #263e5a;
-    --hero-muted: #526d86;
-    --hero-accent: #b71038;
-    --hero-grid: rgba(86, 126, 172, .10);
-    --hero-tag-bg: rgba(255, 255, 255, .72);
-    --hero-tag-border: #c6d5e5;
-    --hero-tag-text: #29496b;
-    --hero-shadow: rgba(28, 51, 77, .08);
-    --hero-glow: rgba(209, 23, 57, .22);
-    --hero-pulse: rgba(234, 34, 70, .36);
-    --hero-image-filter: saturate(1.12) drop-shadow(0 0 6px var(--hero-glow));
+    --hero-surface: linear-gradient(115deg, rgba(7,18,33,.94), rgba(9,22,40,.84));
+    --hero-border: #91c9ee;
+    --hero-name: #f6faff;
+    --hero-role: #eef5fd;
+    --hero-muted: #ccddf0;
+    --hero-accent: #aedfff;
+    --hero-grid: rgba(117,173,224,.045);
+    --hero-tag-bg: rgba(11,27,49,.6);
+    --hero-tag-border: #80b2d6;
+    --hero-tag-text: #edf6ff;
+    --hero-shadow: rgba(0,0,0,.18);
+    --hero-glow: rgba(255, 45, 75, .45);
+    --hero-pulse: rgba(255, 92, 120, .61);
+    --hero-image-filter: saturate(1.18) brightness(1.15) drop-shadow(0 0 9px var(--hero-glow));
     box-sizing: border-box;
     position: relative;
     isolation: isolate;
@@ -33,22 +33,6 @@
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
     container-type: inline-size;
   }
-  html[data-theme="dark"] .homepage-research-hero {
-    --hero-surface: radial-gradient(ellipse at 89% 50%, rgba(175, 26, 60, .13), transparent 50%), linear-gradient(116deg, #0f2034 0%, #131b2b 58%, #181521 100%);
-    --hero-border: #354a61;
-    --hero-name: #f2f6ff;
-    --hero-role: #d0dfee;
-    --hero-muted: #a9c1d9;
-    --hero-accent: #ff6b80;
-    --hero-grid: rgba(117, 173, 224, .10);
-    --hero-tag-bg: rgba(80, 135, 185, .10);
-    --hero-tag-border: #385a77;
-    --hero-tag-text: #d7e8f8;
-    --hero-shadow: rgba(0, 0, 0, .24);
-    --hero-glow: rgba(255, 45, 75, .45);
-    --hero-pulse: rgba(255, 92, 120, .61);
-    --hero-image-filter: saturate(1.18) brightness(1.15) drop-shadow(0 0 9px var(--hero-glow));
-  }
   .homepage-research-hero::before {
     content: "";
     position: absolute;
@@ -62,7 +46,7 @@
   .homepage-hero-copy {
     min-width: 0;
     padding: .25rem 0 .25rem .8rem;
-    border-left: 3px solid var(--hero-accent);
+    border-left: 0;
   }
   .homepage-hero-copy .homepage-hero-eyebrow {
     color: var(--hero-accent);
@@ -116,7 +100,7 @@
   }
   .homepage-hero-mustang {
     position: relative;
-    width: min(100%, 17rem);
+    width: min(85%, 14.45rem);
     aspect-ratio: 640 / 607;
     margin: 0 auto;
     isolation: isolate;
@@ -152,7 +136,7 @@
   @media (max-width: 700px) {
     .homepage-research-hero { grid-template-columns: minmax(0, 1fr); gap: .65rem; padding: 1.15rem; min-height: 0; }
     .homepage-hero-copy .homepage-hero-name { font-size: clamp(1.7rem, 6.5cqi, 2.3rem); }
-    .homepage-hero-mustang { width: min(58%, 12rem); }
+    .homepage-hero-mustang { width: min(49.3%, 10.2rem); }
   }
   @media (prefers-reduced-motion: reduce) {
     .homepage-hero-mustang::after { display: none; animation: none; }
